@@ -23,7 +23,8 @@ com.customcursor.app/
 │   ├── CursorOverlayService.kt          ← Foreground service (keeps overlay alive)
 │   └── BootReceiver.kt                  ← Auto-start on reboot
 └── shizuku/
-    └── ShizukuCursorHelper.kt           ← METHOD 2: True PointerIcon via Shizuku
+    └── ShizukuCursorHelper.kt           ← METHOD 2: True PointerIcon via Shizuku 
+    
 ```
 
 ---
